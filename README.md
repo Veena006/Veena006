@@ -74,12 +74,3 @@ Engineering Student | Aspiring AI Engineer | Python | C++ | DSA
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Veena006&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### 📈 Contribution Graph
-
-<!-- BEGIN ACTIVITY-GRAPH -->
-<!-- END ACTIVITY-GRAPH -->
-
----
-<p align="center">
-  <i>⭐️ From <a href="https://github.com/Veena006">Veena006</a></i>
-</p>
